@@ -9,6 +9,8 @@
 <img src="https://img.shields.io/badge/lang-中文-red?style=for-the-badge" alt="中文">
 </a>
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 </div>
 
 ---
